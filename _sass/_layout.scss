@@ -149,6 +149,39 @@ body.sticky-bottom-footer {
     margin-bottom: 1rem;
   }
 
+  .rd-pubs {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem;
+    margin-top: 0.2rem;
+  }
+
+  .rd-pubs-label {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--global-text-color);
+    margin-right: 0.2rem;
+  }
+
+  .rd-pub {
+    font-size: 0.74rem;
+    font-weight: 700;
+    color: var(--global-theme-color);
+    border: 1px solid var(--global-theme-color);
+    border-radius: 4px;
+    padding: 0.12rem 0.5rem;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background 0.15s ease, color 0.15s ease;
+
+    &:hover {
+      background: var(--global-theme-color);
+      color: var(--global-hover-text-color, #fff);
+      text-decoration: none;
+    }
+  }
+
   .rd-kw {
     font-size: 0.72rem;
     background: var(--global-code-bg-color);

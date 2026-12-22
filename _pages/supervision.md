@@ -63,7 +63,7 @@ nav_order: 3
 </tr>
 <tr>
   <td class="sv-td-name">Jingpo Xu</td>
-  <td>On the Feasibility of LLM Model Sharding in Edge-Cloud</td>
+  <td>On the Feasibility of LLM Model Sharding in Edge-Cloud =&gt; (<a href="https://arxiv.org/abs/2610.08268">PerCom 27</a>)</td>
   <td>UvA</td>
   <td class="sv-td-year">2022–2025</td>
 </tr>

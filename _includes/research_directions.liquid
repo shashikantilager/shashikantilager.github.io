@@ -1,5 +1,5 @@
 <section class="research-directions">
-  <h2 class="section-heading">Research Directions</h2>
+  <h2 class="section-heading">Research</h2>
   <div class="rd-grid">
     {% for dir in site.data.research_directions %}
       <div class="rd-card">
@@ -12,6 +12,14 @@
             <span class="rd-kw">{{ kw }}</span>
           {% endfor %}
         </div>
+        {% if dir.selected_pubs %}
+          <div class="rd-pubs">
+            <span class="rd-pubs-label">Selected publications:</span>
+            {% for pub in dir.selected_pubs %}
+              <a class="rd-pub" href="{{ pub.url }}" target="_blank" rel="noopener">{{ pub.label }}</a>
+            {% endfor %}
+          </div>
+        {% endif %}
       </div>
     {% endfor %}
   </div>

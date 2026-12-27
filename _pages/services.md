@@ -9,7 +9,10 @@ nav_order: 5
 
 ## Organising Committee
 
-- Co-Chair, GreenSys Workshop (co-located with EuroSys), Edinburgh, UK, 2026 \| [Link](https://greensys-org.github.io/workshop/)
+- Co-Chair, GreenSys Workshop (co-located with EuroSys), Rabat, Morocco, 2027 \| [Link](https://greensys-org.github.io/workshop/)
+- Co-Chair, MINDS Workshop (co-located with COMSNETS), Bengaluru, India, 2027 \| [Link](https://www.comsnets.org/minds_workshop)
+- Co-Chair, GreenSys Workshop (co-located with EuroSys), Edinburgh, UK, 2026 \| [Link](https://greensys-org.github.io/workshop/2026/)
+- Co-Chair, MINDS Workshop (co-located with COMSNETS), Bengaluru, India, 2026
 - Publicity Chair, IEEE CCGrid 2026, Sydney, Australia
 - Founding Co-Chair, GreenSys Workshop (co-located with EuroSys), Rotterdam, Netherlands, 2025 \| [Link](https://greensys-org.github.io/workshop/2025/)
 - Organisation Committee, IEEE IC2E 2022, Virtual
@@ -28,9 +31,13 @@ nav_order: 5
 
 ## Technical Program Committee
 
+- HPDC 2027, Atlanta, GA, USA
+- IEEE CCGrid 2027, Dallas–Fort Worth, TX, USA
+- ICT4S 2027, Paris, France
 - IEEE CCGrid 2026, Sydney, Australia
 - IEEE CLOUD 2026, Washington DC, USA
 - ICPP 2026, Singapore
+- ICT4S 2026, Bern, Switzerland
 - IEEE CCGrid 2025, Tromsø, Norway
 - IEEE CLOUD 2025, Helsinki, Finland
 - HPDC 2025, Notre Dame, IN, USA
@@ -54,6 +61,6 @@ nav_order: 5
 
 ## Others
 
-- Funding body review panels (NWO, FWO, ETH Zurich, etc.)
+- Funding body review panels (NWO, FWO, SNSF Switzerland, etc.)
 - PhD thesis examination
 - IEEE volunteer and technical community activities

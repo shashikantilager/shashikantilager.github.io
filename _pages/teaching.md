@@ -12,7 +12,22 @@ I have been actively involved in [Teaching](#teaching)  activities. The details 
 
 <!-- ### Teaching -->
 
+#### 2027
+
+##### **[ML Programming and ML Ops](https://datanose.nl/Course/Manual/147389)**, Semester 1, Period 3
+*Coordinator/Lecturer, University of Amsterdam, Netherlands*
+- This is a second-year course in the Bachelor's Artificial Intelligence program (5 EC).
+- The course focuses on the engineering side of AI. Specifically, it covers:
+  - Building, debugging, and profiling machine learning models with PyTorch
+  - MLOps practices for reproducible, scalable, and maintainable ML systems, including testing, CI, and experiment tracking
+  - Running ML workloads with SLURM on Snellius, the Dutch national supercomputer
+  - Data pipelines for real-world tabular, text, sequence, and image data
+  - Group project to design and evaluate a multimodal ML pipeline using foundation-model embeddings and LLM inference
+
 #### 2026
+
+##### **[Large Systems](https://datanose.nl/Course/Manual/146505)**, Semester 1, Period 2
+*Coordinator/Lecturer, University of Amsterdam, Netherlands*
 
 ##### **[Connecting Your Digital World](https://datanose.nl/Course/Manual/129140/Connecting%20your%20Digital%20World/2026)**, Semester 2, Period 4-5
 *Coordinator/Lecturer, University of Amsterdam, Netherlands*

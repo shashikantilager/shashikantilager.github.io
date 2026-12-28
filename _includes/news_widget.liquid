@@ -1,5 +1,7 @@
 {% if site.news != blank %}
-  {% assign news_items = site.news | reverse %}
+  {% assign pinned_news = site.news | where: 'pinned', true | reverse %}
+  {% assign other_news = site.news | where_exp: 'item', 'item.pinned != true' | reverse %}
+  {% assign news_items = pinned_news | concat: other_news %}
   <section class="news-widget">
     <div class="news-widget-header">
       <h2 class="section-heading">Recent News</h2>

@@ -3,9 +3,7 @@
   title: "Green AI"
   subtitle: "Sustainable AI Infrastructure"
   description: >
-    AI has become one of the most energy-hungry workloads in computing, and its
-    footprint grows with every new model. The AI stack is complex, and its resource
-    and energy footprint cuts across many layers, from models and serving frameworks
+    The AI stack is complex, and its resource and energy footprint cuts across many layers, from models and serving frameworks
     to GPUs, servers, and where and when a job runs. I enjoy bringing observability
     to this stack, measuring trade-offs on real hardware, and building systems that
     use less energy without hurting performance, from LLM inference and code
@@ -53,6 +51,8 @@
     - Heterogeneous computing
   pub_query: "cloud OR resource OR scheduling OR QoS"
   selected_pubs:
+    - label: "ICPE '26"
+      url: "https://arxiv.org/abs/2603.16818"
     - label: "UCC '23"
       url: "https://doi.org/10.1145/3603166.3632137"
     - label: "TMC '22"
@@ -86,8 +86,6 @@
     - Task offloading
   pub_query: "edge OR IoT OR federated OR offload"
   selected_pubs:
-    - label: "PerCom '27"
-      url: "https://arxiv.org/abs/2610.08268"
     - label: "TAAS '26"
       url: "https://dl.acm.org/doi/10.1145/3736726"
     - label: "IEEE TSC '25"

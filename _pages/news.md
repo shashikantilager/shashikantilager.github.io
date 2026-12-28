@@ -8,7 +8,9 @@ nav_order: 6
 ---
 
 {% if site.news != blank %}
-  {% assign news_items = site.news | reverse %}
+  {% assign pinned_news = site.news | where: 'pinned', true | reverse %}
+  {% assign other_news = site.news | where_exp: 'item', 'item.pinned != true' | reverse %}
+  {% assign news_items = pinned_news | concat: other_news %}
   {% assign current_year = "" %}
 
   <div class="news-timeline">

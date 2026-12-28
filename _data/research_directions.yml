@@ -6,7 +6,7 @@
     The AI stack is complex, and its resource and energy footprint cuts across many layers, from models and serving frameworks
     to GPUs, servers, and where and when a job runs. I enjoy bringing observability
     to this stack, measuring trade-offs on real hardware, and building systems that
-    use less energy without hurting performance, from LLM inference and code
+    use less energy while meeting performance targets, from LLM inference and code
     generation to carbon-aware workload management. More recently, we are exploring
     the intersection of AI data centers and the power grid, including demand
     flexibility and grid-aware operation, since these facilities now directly affect
